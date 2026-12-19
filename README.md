@@ -1,67 +1,90 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hello,%20I'm%20Muhammet%20Omer!&fontSize=70&fontAlignY=35&desc=AI%20Architect%20%7C%20Data%20Scientist%20%7C%20Full%20Stack%20Developer&descAlignY=55" />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Muhammed Nur Hamduömer — secure handshake" src="assets/hero-light.svg" width="880">
+  </picture>
+</p>
 
 <p align="center">
-  <a href="https://github.com/MuhammetOmerd"><img src="https://komarev.com/ghpvc/?username=MuhammetOmerd&style=for-the-badge&color=blueviolet" alt="Profile Views"></a>
-  <a href="https://linkedin.com/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:muhammetomer0101@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="mailto:muhammetomer0101@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/muhammed-nur-hamdu%C3%B6mer-0476843a1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://my-portfolio-site-sage-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </p>
+
+<p align="center"><em>I like systems where every claim is backed by a test, and every failure says what it is.</em></p>
 
 ---
 
-## 🌟 Öne Çıkan Projem (Featured Project)
+## whoami
+
+I'm a **2nd-year Computer Engineering student at İstanbul Sağlık ve Teknoloji Üniversitesi (İSTÜN)**.
+Most of my time goes into two things: **secure systems software in C++** and **applied machine learning**.
+
+Right now that means **NetGuard Core**, the secure messaging MVP my team is building for the
+**Teknopark İstanbul HASAT 2026** entrepreneurship program. I care less about how many features
+a project has and more about whether each one can be explained, tested and defended.
+
+## secure systems
+
+Encrypting data is the easy part. The hard part is everything around it: what happens when a
+message arrives twice, when a connection drops before the acknowledgement, when a key file has the
+wrong permissions, or when a frame claims to be 4 GB long.
+
+So in NetGuard the rules are simple: **length is checked before memory is allocated, unverified
+data is never delivered, and the sender always reports an honest outcome** —
+`delivered`, `unresolved` or `failed`. Every one of those rules has a test.
+
+## applied ML
+
+On the other side I build small, complete ML products: take messy data, train a model that is good
+enough, and put it behind an interface a non-technical person can actually use.
+
+## projects
 
 <table>
-  <tr>
-    <td width="60%">
-      <h3 align="center">🧠 NexHR - AI Performans Analitiği (SaaS)</h3>
-      <p align="center">İnsan Kaynakları verilerini Makine Öğrenmesi (Machine Learning) ile analiz eden, çalışanların işten ayrılma risklerini tahmin eden ve otomatik PDF raporları sunan bulut tabanlı bir SaaS platformu.</p>
-      <div align="center">
-        <a href="https://muhammetomer-nexhr.streamlit.app" target="_blank">
-          <img src="https://img.shields.io/badge/CANLI_DEMO_İÇİN_TIKLAYIN-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white&font-size=20" alt="Canlı Demo" />
-        </a>
-      </div>
-      <br>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
-        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" />
-      </p>
-    </td>
-    <td width="40%">
-      <a href="https://muhammetomer-nexhr.streamlit.app">
-        <img src="https://img.icons8.com/color/250/000000/brain.png" width="100%" alt="NexHR Logo"/>
-      </a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔐 NetGuard Core
+
+Encrypted, acknowledged message and file transfer between computers on a local network.
+AES-256-GCM with authenticated headers, optional **mutual TLS 1.3** with a private CA, ACKs with
+bounded retries and at-most-once delivery, key rotation, and an encrypted message vault.
+Tested with CTest, GCC + Clang `-Werror`, ASan/UBSan, libFuzzer and GitHub Actions CI.
+
+*In progress:* Noise XX device sessions · Qt 6 desktop app · native Windows build.
+
+`C++17` `OpenSSL 3` `TLS 1.3` `CMake` `Linux` · <sub>private repo — demo on request</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧠 NexHR
+
+HR analytics web app: analyses employee data with machine learning, estimates attrition risk
+and generates PDF reports.
+
+`Python` `scikit-learn` `Supabase` `Streamlit` · <sub><a href="https://muhammetomer-nexhr.streamlit.app">live demo</a></sub>
+
+</td>
+</tr>
 </table>
+
+## stack
+
+| | |
+|---|---|
+| **systems & security** | C++17 · CMake · OpenSSL 3 · TLS 1.3 · POSIX sockets · Linux · Bash · Qt 6 |
+| **ML & data** | Python · scikit-learn · PostgreSQL / Supabase · Streamlit |
+| **web** | JavaScript · React · HTML / CSS |
+| **practice** | Git & pull requests · GitHub Actions · sanitizers & fuzzing · threat modelling · design docs |
 
 ---
 
-## 👨‍💻 Hakkımda (About Me)
-
-🎓 **1st-year Computer Engineering student** at Istanbul University of Health and Technology  
-🤖 Passionate about **Artificial Intelligence, Modern Web Design, and Innovative Technologies**  
-🚀 Continuously improving myself with a creator mindset, focusing on analytical thinking, problem-solving, and building **commercial-level SaaS architectures.**
-
-## 🛠️ Teknolojiler (Tech Stack)
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,supabase,postgres,git,github,vscode" />
+  <a href="mailto:muhammetomer0101@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/muhammed-nur-hamdu%C3%B6mer-0476843a1/">LinkedIn</a> ·
+  <a href="https://my-portfolio-site-sage-iota.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/MuhammetOmerd">GitHub</a>
 </p>
-
-## 📊 İstatistikler (GitHub Stats)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuhammetOmerd&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Muhammet's GitHub stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MuhammetOmerd&theme=tokyonight&hide_border=true&background=0D1117" alt="Muhammet's GitHub streak" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MuhammetOmerd&theme=tokyonight" width="48%" />
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</div>
