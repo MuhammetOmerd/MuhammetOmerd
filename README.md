@@ -80,6 +80,16 @@ and generates PDF reports.
 | **web** | JavaScript · React · HTML / CSS |
 | **practice** | Git & pull requests · GitHub Actions · sanitizers & fuzzing · threat modelling · design docs |
 
+## contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammetOmerd/MuhammetOmerd/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammetOmerd/MuhammetOmerd/output/github-snake.svg">
+    <img alt="contribution graph snake" src="https://raw.githubusercontent.com/MuhammetOmerd/MuhammetOmerd/output/github-snake.svg">
+  </picture>
+</p>
+
 ---
 
 <p align="center">
